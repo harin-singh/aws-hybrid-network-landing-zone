@@ -1,6 +1,6 @@
 # AWS Hybrid Network Landing Zone
 
-Terraform modules for an AWS hub-and-spoke network: Transit Gateway with separate route tables, centralized inspection (Network Firewall + NAT), hybrid DNS (Route 53 Resolver), and a BGP Site-to-Site VPN to a simulated on-premises router.
+Terraform modules for an AWS hub-and-spoke network: Transit Gateway with separate route tables, centralized egress and inspection (Network Firewall + NAT), hybrid DNS (Route 53 Resolver), and a BGP Site-to-Site VPN to a simulated on-premises router.
 
 Related: [aws-network-mcp](https://github.com/harin-singh/aws-network-mcp) for network diagnostics against a deployed hub.
 
